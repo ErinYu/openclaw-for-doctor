@@ -97,13 +97,26 @@ sequenceDiagram
 ## 快速开始
 
 ```bash
-cd /tmp/MedSociety/openclaw-for-doctor
+# 1. 克隆项目（如果尚未克隆）
+git clone <repository-url>
+cd openclaw-for-doctor
+
+# 2. 创建虚拟环境
 python3 -m venv .venv
 source .venv/bin/activate
+
+# 3. 安装依赖
 pip install -r requirements.txt
+
+# 4. 配置环境变量
 cp .env.example .env
+# 根据需要编辑 .env，配置 OPENCLAW_DOCTOR_API_TOKEN 等选项
+
+# 5. 启动服务
 uvicorn app.main:app --reload --port 8010
 ```
+
+启动成功后访问 http://127.0.0.1:8010/api/health 检查服务状态。
 
 ## 核心配置
 
