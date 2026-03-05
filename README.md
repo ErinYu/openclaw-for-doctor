@@ -97,8 +97,8 @@ sequenceDiagram
 ## 快速开始
 
 ```bash
-# 1. 克隆项目（如果尚未克隆）
-git clone <repository-url>
+# 1. 克隆项目
+git clone git@github.com:ErinYu/openclaw-for-doctor.git
 cd openclaw-for-doctor
 
 # 2. 创建虚拟环境
